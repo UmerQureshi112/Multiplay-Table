@@ -45,12 +45,22 @@ li{
      text-decoration: none;
 }
 
-@media only screen and (max-width: 530px) {
+@media only screen and (max-width: 600px) {
 .container{
     width: 70vw;
 }
 
 .input{
-     padding: 4vw 3vw;
+     padding: 2vw 3vw;
+}
+}
+
+@media only screen and (max-width: 480px) {
+.container{
+    width: 100vw;
+}
+
+.input{
+     padding: 2vw 3vw;
 }
 }
