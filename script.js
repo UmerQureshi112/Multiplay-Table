@@ -25,6 +25,7 @@ submit.addEventListener("click", ()=>{
 })
 
 clear.addEventListener("click", ()=>{
-   ul.remove()
-  ul.style.transition = "0.5s";
+   ul.textContent = "";
 })
+
+
