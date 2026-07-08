@@ -49,4 +49,8 @@ li{
 .container{
     width: 70vw;
 }
+
+.input{
+     padding: 2vw 3vw;
+}
 }
